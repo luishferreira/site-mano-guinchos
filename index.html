@@ -77,21 +77,22 @@
       "@context": "https://schema.org",
       "@type": "TowingService",
       "name": "Mano Guinchos",
-      "description": "Serviço de guincho 24 horas com base na Zona Norte, atendendo toda Porto Alegre e Região Metropolitana para carros, motos e utilitários. Aceitamos cartão de crédito",
-      "telephone": "+5551997671932",
+      "description": "Serviço de guincho 24 horas com base na Zona Norte, atendendo toda Porto Alegre e Região Metropolitana para carros, motos e utilitários. Aceitamos Pix e cartão por aproximação.",
+      "telephone": "+5551984600584",
       "email": "contato@manoguinchos.com.br",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "Rua Trópicos, 39 - Protásio Alves",
         "addressLocality": "Porto Alegre",
         "addressRegion": "RS",
         "postalCode": "91260-252",
         "addressCountry": "BR"
-        "streetAddress": "Rua Trópicos, 39 - Protásio Alves"
       },
-      "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 00:00-23:59", // 24/7
-      "image": "https://www.manoguinchos.com.br/imagem-logo-mano-guinchos.jpg", // SUBSTITUA PELA URL DO SEU LOGO OU IMAGEM PRINCIPAL
+      "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 00:00-23:59",
+      "paymentAccepted": "Pix, cartão de crédito e débito (somente por aproximação)",
+      "image": "https://www.manoguinchos.com.br/guincho.jpg",
       "url": "https://www.manoguinchos.com.br/",
-      "priceRange": "$", // Ajuste conforme sua faixa de preço (ex: $, $$, $$$)
+      "priceRange": "$",
       "areaServed": [
         {
           "@type": "City",
@@ -116,14 +117,14 @@
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Guincho para Motos em Porto Alegre" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reboque Porto Alegre 24h" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Socorro Pane Seca Porto Alegre e Região" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auxiliar de Partida Porto Alegre e Região" } }
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aceitamos Cartão de Credito" } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auxiliar de Partida Porto Alegre e Região" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transporte de Veículos" } }
         ]
       }
     }
     </script>
 </head>
-<body class="bg-slate-50 text-slate-800">
+<body class="bg-slate-50 text-slate-800 pb-20 md:pb-0">
     <header class="bg-slate-800 text-white shadow-md sticky top-0 z-50" role="banner">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
@@ -137,7 +138,7 @@
                     <a href="#area" class="hover:text-yellow-400 transition-colors">Área de Atuação</a>
                     <a href="#sobre" class="hover:text-yellow-400 transition-colors">Sobre Nós</a>
                     <a href="#contato" class="hover:text-yellow-400 transition-colors">Fale Conosco</a>
-                    <a href="tel:051984600584" class="bg-yellow-500 hover:bg-yellow-600 text-slate-900 font-semibold py-2 px-4 rounded-lg shadow-md cta-button flex items-center">
+                    <a href="tel:+5551984600584" class="bg-yellow-500 hover:bg-yellow-600 text-slate-900 font-semibold py-2 px-4 rounded-lg shadow-md cta-button flex items-center">
                         <div class="text-center"><i class="fas fa-phone-alt mr-2"></i>Ligue Agora: <span class="whitespace-nowrap">(51) 98460-0584</span></div>
                     </a>
                 </nav>
@@ -153,7 +154,7 @@
             <a href="#area" class="block py-3 px-4 text-sm hover:bg-slate-600 hover:text-yellow-400 transition-colors">Área de Atuação</a>
             <a href="#sobre" class="block py-3 px-4 text-sm hover:bg-slate-600 hover:text-yellow-400 transition-colors">Sobre Nós</a>
             <a href="#contato" class="block py-3 px-4 text-sm hover:bg-slate-600 hover:text-yellow-400 transition-colors">Fale Conosco</a>
-            <a href="tel:051984600584" class="block py-3 px-4 text-sm bg-yellow-500 text-slate-900 font-semibold hover:bg-yellow-600 text-center cta-button">
+            <a href="tel:+5551984600584" class="block py-3 px-4 text-sm bg-yellow-500 text-slate-900 font-semibold hover:bg-yellow-600 text-center cta-button">
                 <i class="fas fa-phone-alt mr-2"></i>Ligue Urgente: (51) 98460-0584
             </a>
             <a href="https://wa.me/5551997681932?text=Bom%20dia!%20Gostaria%20de%20um%20orçamento!" target="_blank" rel="noopener noreferrer" class="block py-3 px-4 text-sm bg-green-500 text-white font-semibold hover:bg-green-600 text-center cta-button mt-2">
@@ -171,12 +172,12 @@
                 <p class="text-xl sm:text-2xl mb-4 max-w-3xl mx-auto">
                     Atendimento rápido de guincho em todos os bairros de POA e cidades vizinhas. Socorro 24 horas para seu veículo, com base na Zona Norte para maior agilidade.
                 </p>
-                <p class="text-xl sm:text-2xl mb-4 max-w-3xl mx-auto text-yellow-400 font-bold">Aceitamos cartão (Apenas Aproximação)</p>
+                <p class="text-xl sm:text-2xl mb-4 max-w-3xl mx-auto text-yellow-400 font-bold">Aceitamos Pix e cartão (somente por aproximação)</p>
                 <p class="text-3xl sm:text-4xl font-bold text-yellow-400 mb-8">
                     <i class="fas fa-phone-volume mr-2"></i>Ligue Agora para Guincho Urgente: <span class="whitespace-nowrap">(51) 98460-0584</span>
                 </p>
                 <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4">
-                    <a href="tel:051984600584" class="bg-yellow-500 hover:bg-yellow-600 text-slate-900 font-bold py-4 px-8 rounded-lg text-lg shadow-xl cta-button flex items-center justify-center w-full sm:w-auto">
+                    <a href="tel:+5551984600584" class="bg-yellow-500 hover:bg-yellow-600 text-slate-900 font-bold py-4 px-8 rounded-lg text-lg shadow-xl cta-button flex items-center justify-center w-full sm:w-auto">
                         <i class="fas fa-phone-alt mr-3"></i>Solicitar Guincho em POA 
                     </a>
                     <a href="https://wa.me/5551997681932?text=Bom%20dia!%20Gostaria%20de%20um%20orçamento!" target="_blank" rel="noopener noreferrer" class="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-lg text-lg shadow-xl cta-button flex items-center justify-center w-full sm:w-auto">
@@ -287,7 +288,7 @@
                 <h2 id="contato-heading" class="text-3xl md:text-4xl font-bold mb-6">Precisa de Guincho em Porto Alegre ou Região? Ligue para o Mano Guinchos!</h2>
                 <p class="text-lg text-slate-300 mb-8 max-w-xl mx-auto">Não fique na mão! Entre em contato agora mesmo. Estamos prontos para te ajudar com reboque a qualquer hora do dia ou da noite.</p>
                 <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4">
-                    <a href="tel:051984600584" class="bg-yellow-500 hover:bg-yellow-600 text-slate-900 font-bold py-4 px-8 rounded-lg text-lg shadow-xl cta-button flex items-center justify-center w-full sm:w-auto">
+                    <a href="tel:+5551984600584" class="bg-yellow-500 hover:bg-yellow-600 text-slate-900 font-bold py-4 px-8 rounded-lg text-lg shadow-xl cta-button flex items-center justify-center w-full sm:w-auto">
                         <div>
                             <i class="fas fa-phone-alt mr-3"></i>Ligar para Guincho: <span class="whitespace-nowrap">(51) 98460-0584</span>
                         </div>
@@ -317,7 +318,7 @@
                 </div>
                 <div>
                     <h3 class="text-lg font-semibold text-white mb-3">Contato Rápido - Mano Guinchos</h3>
-                    <p class="text-sm mb-1"><i class="fas fa-phone-alt mr-2 text-yellow-400"></i><a href="tel:051984600584" class="hover:text-yellow-400">(51) 98460-0584</a></p>
+                    <p class="text-sm mb-1"><i class="fas fa-phone-alt mr-2 text-yellow-400"></i><a href="tel:+5551984600584" class="hover:text-yellow-400">(51) 98460-0584</a></p>
                     <p class="text-sm mb-1"><i class="fas fa-envelope mr-2 text-yellow-400"></i><a href="mailto:contato@manoguinchos.com.br" class="hover:text-yellow-400">contato@manoguinchos.com.br</a></p>
                     <p class="text-sm"><i class="fas fa-map-marker-alt mr-2 text-yellow-400"></i>Base na Zona Norte, Atendimento em toda Porto Alegre e Região Metropolitana</p>
                     <div class="mt-4 flex space-x-4">
@@ -333,7 +334,29 @@
         </div>
     </footer>
 
+    <!-- Barra fixa de contato (somente celular) -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-50 grid grid-cols-2 gap-2 p-2 bg-slate-800 shadow-[0_-4px_12px_rgba(0,0,0,0.25)]" role="navigation" aria-label="Contato rápido">
+        <a href="tel:+5551984600584" data-local="barra_fixa" class="bg-yellow-500 text-slate-900 font-bold py-3 rounded-lg text-center text-base flex items-center justify-center">
+            <i class="fas fa-phone-alt mr-2"></i>Ligar Agora
+        </a>
+        <a href="https://wa.me/5551997681932?text=Bom%20dia!%20Gostaria%20de%20um%20orçamento!" data-local="barra_fixa" target="_blank" rel="noopener noreferrer" class="bg-green-500 text-white font-bold py-3 rounded-lg text-center text-base flex items-center justify-center">
+            <i class="fab fa-whatsapp mr-2 text-lg"></i>WhatsApp
+        </a>
+    </div>
+
     <script>
+        // Eventos GA4: cliques em ligar e WhatsApp (marcar como evento-chave no GA4 para importar no Google Ads)
+        document.addEventListener('click', (e) => {
+            const link = e.target.closest('a[href^="tel:"], a[href*="wa.me/"]');
+            if (!link || typeof gtag !== 'function') return;
+            const local = link.dataset.local
+                || (link.closest('header') && 'topo')
+                || (link.closest('footer') && 'rodape')
+                || (link.closest('section[id]') && link.closest('section[id]').id)
+                || 'hero';
+            const evento = link.href.startsWith('tel:') ? 'clique_ligar' : 'clique_whatsapp';
+            gtag('event', evento, { local_do_botao: local, link_url: link.href });
+        });
         // Script para menu mobile
         const mobileMenuButton = document.getElementById('mobile-menu-button');
         const mobileMenu = document.getElementById('mobile-menu');
